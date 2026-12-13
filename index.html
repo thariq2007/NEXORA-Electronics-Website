@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXORA — Technology That Moves You Forward</title>
+  <meta
+    name="description"
+    content="NEXORA personal electronics campaign showcase. Explore next-generation smartphones, laptops, audio devices, smartwatches, and smart home technology."
+  />
+  <meta name="theme-color" content="#080B12" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- A. Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Campaign announcement">
+    <div class="container announcement-inner">
+      <span class="announcement-pulse" aria-hidden="true"></span>
+      <p class="announcement-text" data-config="announcement.message">
+        NEXT-GEN TECHNOLOGY. BETTER EVERYDAY.
+      </p>
+      <a
+        href="#featured"
+        class="announcement-link"
+        data-config-link="announcement"
+      >
+        Explore X1 Series <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- B. Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="NEXORA Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="url(#navLogoGrad)" stroke-width="2" />
+            <path d="M9 23V9L16 18V9M16 23V14L23 23V9" stroke="url(#navLogoGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="navLogoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7C5CFC" />
+                <stop offset="1" stop-color="#00D4FF" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text" data-config="brand.name">NEXORA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list" id="nav-list">
+          <!-- Populated dynamically from config.js with static fallback -->
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#innovation" class="nav-link">Innovation</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#trending" class="btn btn-primary btn-sm nav-cta" data-config-link="navCta">
+          Explore Collection
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+        <a href="#trending" class="btn btn-primary mobile-drawer-cta" data-config-link="navCta">
+          Explore Collection
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- C. Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg-effects" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="glow-orb glow-orb-purple"></div>
+        <div class="glow-orb glow-orb-cyan"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="section-eyebrow" data-config="hero.eyebrow">2026 FLAGSHIP CAMPAIGN</span>
+          <h1 class="hero-title" data-config="hero.heading">
+            TECHNOLOGY THAT MOVES YOU FORWARD.
+          </h1>
+          <p class="hero-description" data-config="hero.description">
+            Discover smarter devices, powerful performance, and technology designed for the way you live.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#products" class="btn btn-primary btn-lg" data-config-link="hero.primaryCta">
+              Explore Products
+            </a>
+            <a href="#innovation" class="btn btn-outline btn-lg" data-config-link="hero.secondaryCta">
+              Discover Innovation
+            </a>
+          </div>
+
+          <div class="hero-stats" id="hero-stats" aria-label="Key hardware highlights"></div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="hero-image-frame">
+            <div class="hero-image-ring" aria-hidden="true"></div>
+            <img
+              id="hero-image"
+              src="assets/images/hero-device.jpg"
+              alt="NEXORA flagship smartphone with luminous violet and cyan edge-to-edge display"
+              class="hero-device-img"
+              width="720"
+              height="720"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Featured Product Section -->
+    <section class="section featured-section" id="featured">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="featured-badge">FLAGSHIP RELEASE</span>
+          <h2 class="section-title" data-config="featuredProduct.sectionHeading">
+            MEET THE NEXT GENERATION
+          </h2>
+        </div>
+
+        <div class="featured-card reveal">
+          <div class="featured-media">
+            <div class="featured-glow" aria-hidden="true"></div>
+            <img
+              id="featured-image"
+              src="assets/images/featured-x1-pro.jpg"
+              alt="NEXORA X1 Pro dual view showing titanium camera array and edge-to-edge OLED screen"
+              loading="lazy"
+              width="680"
+              height="540"
+            />
+          </div>
+
+          <div class="featured-info">
+            <div class="featured-kicker">
+              <span class="pill-badge">Flagship</span>
+              <span class="featured-price-tag">
+                <span data-config="featuredProduct.startingPriceLabel">Starting at</span>
+                <strong data-config="featuredProduct.price">₹49,999</strong>
+              </span>
+            </div>
+            <h3 class="featured-product-name" data-config="featuredProduct.name">NEXORA X1 PRO</h3>
+            <p class="featured-product-desc" data-config="featuredProduct.description">
+              Crafted from aerospace-grade titanium with an adaptive 120Hz OLED display, AI-accelerated imaging, and all-day thermal efficiency.
+            </p>
+
+            <ul class="featured-specs-grid" id="featured-features-list"></ul>
+
+            <div class="featured-finishes" aria-label="Available finishes">
+              <span class="finish-label">Finish: <strong id="featured-finish-name">Obsidian Titanium</strong></span>
+              <div class="finish-swatches" id="featured-finish-swatches">
+                <button type="button" class="finish-swatch is-active" data-finish="Obsidian Titanium" style="--swatch:#1e293b" aria-label="Obsidian Titanium"></button>
+                <button type="button" class="finish-swatch" data-finish="Violet Frost" style="--swatch:#7c5cfc" aria-label="Violet Frost"></button>
+                <button type="button" class="finish-swatch" data-finish="Cyan Pulse" style="--swatch:#00d4ff" aria-label="Cyan Pulse"></button>
+              </div>
+            </div>
+
+            <div class="featured-actions">
+              <a href="#trending" class="btn btn-primary btn-lg" data-config-link="featuredProduct.cta">
+                Discover More
+              </a>
+              <button type="button" class="btn btn-ghost btn-lg" id="featured-quick-view-btn">
+                View Full Specs
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Product Categories -->
+    <section class="section categories-section" id="products">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-eyebrow">CONNECTED LINEUP</span>
+          <h2 class="section-title" data-config="categories.heading">EXPLORE OUR ECOSYSTEM</h2>
+          <p class="section-subtitle" data-config="categories.subtitle">
+            Precision hardware designed to work effortlessly together across every part of your day.
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- F. Trending Products -->
+    <section class="section trending-section" id="trending">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">CURATED CAMPAIGN PICKS</span>
+            <h2 class="section-title" data-config="trending.heading">TECH PICKS OF THE WEEK</h2>
+          </div>
+          <p class="section-subtitle" data-config="trending.subtitle">
+            Sample campaign showcase highlighting our most requested devices this season.
+          </p>
+        </div>
+
+        <div class="trending-filters reveal" id="trending-filters" role="tablist" aria-label="Filter trending products by category">
+          <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-pill" data-filter="Smartphones" role="tab" aria-selected="false">Smartphones</button>
+          <button type="button" class="filter-pill" data-filter="Audio Devices" role="tab" aria-selected="false">Audio Devices</button>
+          <button type="button" class="filter-pill" data-filter="Smartwatches" role="tab" aria-selected="false">Smartwatches</button>
+          <button type="button" class="filter-pill" data-filter="Laptops" role="tab" aria-selected="false">Laptops</button>
+        </div>
+
+        <div class="trending-grid" id="trending-grid"></div>
+      </div>
+    </section>
+
+    <!-- G. Innovation Section -->
+    <section class="section innovation-section" id="innovation">
+      <div class="container innovation-grid">
+        <div class="innovation-media reveal">
+          <div class="innovation-frame">
+            <img
+              id="innovation-image"
+              src="assets/images/innovation-tech.jpg"
+              alt="Macro view of futuristic neural processor microchip with glowing purple and cyan pathways"
+              loading="lazy"
+              width="640"
+              height="640"
+            />
+            <div class="innovation-chip-badge" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>N1 Neural Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="innovation-content reveal reveal-delay-1">
+          <span class="section-eyebrow" data-config="innovation.eyebrow">ENGINEERING PHILOSOPHY</span>
+          <h2 class="section-title" data-config="innovation.heading">BUILT FOR WHAT'S NEXT</h2>
+          <p class="innovation-description" data-config="innovation.description">
+            Every NEXORA device is engineered from the silicon up to eliminate friction—combining intelligent automation, instant cross-device continuity, and enduring materials.
+          </p>
+
+          <div class="innovation-pillars" id="innovation-pillars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Promotional Campaign Banner -->
+    <section class="section promo-section" aria-label="Promotional campaign banner">
+      <div class="container">
+        <div class="promo-banner reveal">
+          <div class="promo-bg-glow" aria-hidden="true"></div>
+          <div class="promo-content">
+            <span class="section-eyebrow" data-config="promoBanner.eyebrow">LIMITED SEASON CAMPAIGN</span>
+            <h2 class="promo-title" data-config="promoBanner.heading">UPGRADE YOUR WORLD.</h2>
+            <p class="promo-text" data-config="promoBanner.description">
+              Discover technology that makes every moment smarter.
+            </p>
+            <a href="#products" class="btn btn-cyan btn-lg" data-config-link="promoBanner.cta">
+              Explore the Collection
+            </a>
+          </div>
+          <div class="promo-media">
+            <img
+              id="promo-image"
+              src="assets/images/promo-banner.jpg"
+              alt="NEXORA connected ecosystem devices illuminated by violet and cyan studio lighting"
+              loading="lazy"
+              width="620"
+              height="420"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Why Choose NEXORA? -->
+    <section class="section why-section" id="about">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-eyebrow">THE NEXORA STANDARD</span>
+          <h2 class="section-title" data-config="whyChoose.heading">WHY CHOOSE NEXORA?</h2>
+          <p class="section-subtitle" data-config="whyChoose.subtitle">
+            Built around reliability, refined industrial design, and responsive support.
+          </p>
+        </div>
+
+        <div class="why-grid" id="why-grid"></div>
+      </div>
+    </section>
+
+    <!-- J. Studio & Contact Information Section (Static Informational Only) -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-content">
+            <span class="section-eyebrow">EXPERIENCE &amp; PRESS</span>
+            <h2 class="section-title" data-config="contactSection.heading">CONNECT WITH NEXORA</h2>
+            <p class="contact-description" data-config="contactSection.description">
+              Explore our flagship devices, visit a regional experience studio, or reach our campaign team directly.
+            </p>
+          </div>
+
+          <div class="contact-cards" id="contact-cards">
+            <div class="contact-info-card">
+              <span class="contact-card-label">Campaign &amp; Press</span>
+              <a href="mailto:hello@nexora-tech.example" class="contact-card-value" id="contact-email-link">
+                hello@nexora-tech.example
+              </a>
+            </div>
+            <div class="contact-info-card">
+              <span class="contact-card-label">Support Desk</span>
+              <span class="contact-card-value" id="contact-phone-text">+91 80 4000 2026</span>
+            </div>
+            <div class="contact-info-card">
+              <span class="contact-card-label">Experience Studio</span>
+              <span class="contact-card-value" id="contact-location-text">Bengaluru, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- K. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo" aria-label="NEXORA Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="url(#footerLogoGrad)" stroke-width="2" />
+                <path d="M9 23V9L16 18V9M16 23V14L23 23V9" stroke="url(#footerLogoGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <defs>
+                  <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#7C5CFC" />
+                    <stop offset="1" stop-color="#00D4FF" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text" data-config="brand.name">NEXORA</span>
+          </a>
+          <p class="footer-description" data-config="brand.description">
+            Engineering intelligent devices, precision hardware, and connected ecosystems designed for modern life.
+          </p>
+          <div class="footer-socials" id="footer-socials" aria-label="Social media links"></div>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" id="footer-nav-links"></ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-heading">Ecosystem</h3>
+          <ul class="footer-links" id="footer-category-links"></ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:hello@nexora-tech.example" id="footer-email" class="footer-link">
+                hello@nexora-tech.example
+              </a>
+            </li>
+            <li>
+              <span class="contact-label">Support</span>
+              <span id="footer-phone" class="footer-contact-value">+91 80 4000 2026</span>
+            </li>
+            <li>
+              <span class="contact-label">Studio</span>
+              <span id="footer-location" class="footer-contact-value">Bengaluru, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-config="brand.copyright">
+          © 2026 NEXORA Technologies. All rights reserved. 
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- Product Details Modal (Showcase Only, No Cart/Checkout) -->
+  <div
+    class="product-modal-backdrop"
+    id="product-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-product-title"
+    aria-hidden="true"
+  >
+    <div class="product-modal-dialog">
+      <button
+        type="button"
+        class="modal-close-btn"
+        id="modal-close-btn"
+        aria-label="Close product details"
+      >
+        &times;
+      </button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modal-product-image" src="assets/images/prod-x1-pro.jpg" alt="NEXORA product preview" />
+        </div>
+        <div class="modal-details">
+          <span class="section-eyebrow" id="modal-product-category">CATEGORY</span>
+          <h3 class="modal-title" id="modal-product-title">Product Name</h3>
+          <p class="modal-price" id="modal-product-price">₹0</p>
+          <p class="modal-description" id="modal-product-description"></p>
+          <h4 class="modal-specs-heading">Key Specifications</h4>
+          <ul class="modal-specs-list" id="modal-product-specs"></ul>
+          <p class="modal-disclaimer">
+            Illustrative campaign pricing &amp; specifications for showcase purposes.
+          </p>
+          <a href="#products" class="btn btn-primary" id="modal-notify-btn">
+            Explore Full Lineup
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

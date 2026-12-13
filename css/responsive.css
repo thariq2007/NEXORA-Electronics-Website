@@ -1,0 +1,176 @@
+/* ==========================================================================
+   NEXORA Campaign Website — Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .trending-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured-card {
+    gap: 32px;
+    padding: 32px;
+  }
+
+  .promo-banner {
+    padding: 40px;
+  }
+}
+
+@media (max-width: 960px) {
+  :root {
+    --section-py: 72px;
+  }
+
+  .main-nav,
+  .nav-cta {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .hero-section {
+    padding: 56px 0 72px;
+  }
+
+  .hero-grid,
+  .featured-card,
+  .innovation-grid,
+  .promo-banner,
+  .contact-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    width: 100%;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .modal-body {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-media img {
+    max-height: 260px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section-py: 56px;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .announcement-bar {
+    font-size: 0.74rem;
+    padding: 8px 0;
+  }
+
+  .nav-container {
+    height: 68px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    gap: 12px;
+  }
+
+  .hero-stat-value {
+    font-size: 1.25rem;
+  }
+
+  .featured-card {
+    padding: 22px;
+  }
+
+  .featured-specs-grid,
+  .categories-grid,
+  .trending-grid,
+  .innovation-pillars,
+  .why-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-actions {
+    flex-direction: column;
+  }
+
+  .featured-actions .btn {
+    width: 100%;
+  }
+
+  .promo-banner,
+  .contact-banner {
+    padding: 28px 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .modal-details {
+    padding: 22px;
+  }
+}
